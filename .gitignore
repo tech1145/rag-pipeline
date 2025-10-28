@@ -1,0 +1,20 @@
+# --- RAG Pipeline gitignore ---
+qdrant_storage/
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+*.mp4
+*.mp3
+*.wav
+*.zip
+*.json.__done_*
+logs/
+data/
+audio/
+transcripts/
+embeddings/
+voicebank/
+state/
+manifests/
